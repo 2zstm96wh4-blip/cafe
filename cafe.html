@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кофейня «Вишня»</title>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600&family=Yeseva+One&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#e7efdc;--ink:#173629;--cherry:#b8283f;--paper:#fff}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Onest,system-ui,sans-serif}
+.awning{height:44px;background:radial-gradient(circle at 24px 20px,var(--cherry) 24px,transparent 25px) 0 0/96px 44px repeat-x,radial-gradient(circle at 24px 20px,var(--paper) 24px,transparent 25px) 48px 0/96px 44px repeat-x}
+main{max-width:640px;margin:auto;padding:0 20px 40px}
+h1,h2{font-family:'Yeseva One',Georgia,serif;font-weight:400;line-height:1.15}
+h1{font-size:clamp(46px,14vw,82px);margin:36px 0 12px;color:var(--cherry)}
+h2{font-size:30px;margin:48px 0 14px}
+.btn{display:inline-block;background:var(--ink);color:var(--paper);padding:14px 24px;border-radius:40px;text-decoration:none;font-weight:600;margin-top:20px}
+ul{list-style:none;padding:8px 20px;background:var(--paper);border-radius:20px}
+li{display:flex;align-items:baseline;gap:10px;padding:12px 0}
+li i{flex:1;border-bottom:2px dotted #a9bba9}
+li b{white-space:nowrap}
+footer{background:var(--ink);color:var(--paper);text-align:center;padding:24px}
+</style>
+</head>
+<body>
+<div class="awning"></div>
+<main>
+  <h1>Вишня</h1>
+  <p>Маленькая кофейня со свежим кофе и домашней выпечкой. Заходите на завтрак или просто посидеть.</p>
+  <a class="btn" href="#menu">Смотреть меню</a>
+
+  <h2 id="menu">Кофе и напитки</h2>
+  <ul>
+    <li>Эспрессо<i></i><b>18 000 сум</b></li>
+    <li>Капучино<i></i><b>28 000 сум</b></li>
+    <li>Латте<i></i><b>30 000 сум</b></li>
+    <li>Вишнёвый раф<i></i><b>35 000 сум</b></li>
+    <li>Чай в чайнике<i></i><b>20 000 сум</b></li>
+  </ul>
+
+  <h2>К кофе</h2>
+  <ul>
+    <li>Круассан<i></i><b>22 000 сум</b></li>
+    <li>Чизкейк<i></i><b>36 000 сум</b></li>
+    <li>Вишнёвый пирог<i></i><b>32 000 сум</b></li>
+  </ul>
+
+  <h2>Когда мы открыты</h2>
+  <p>Каждый день с 8:00 до 22:00.</p>
+
+  <h2>Где нас найти</h2>
+  <p>Здесь будет ваш адрес.</p>
+  <!-- замените ссылку на свой Telegram -->
+  <a class="btn" href="https://t.me/">Написать в Telegram</a>
+</main>
+<footer>Кофейня «Вишня», бета-версия</footer>
+</body>
+</html>
